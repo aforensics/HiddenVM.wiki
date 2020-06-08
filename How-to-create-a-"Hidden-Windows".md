@@ -1,4 +1,4 @@
-The cryptographic deniability of VeraCrypt's (formerly Truecrypt's) ["Hidden Operating System"](https://www.veracrypt.fr/en/VeraCrypt%20Hidden%20Operating%20System.html) functionality was [defeated by security researchers in 2017](https://ro.uow.edu.au/cgi/viewcontent.cgi?article=1542&context=eispapers1).
+The cryptographic deniability of VeraCrypt's (formerly TrueCrypt's) ["Hidden Operating System"](https://www.veracrypt.fr/en/VeraCrypt%20Hidden%20Operating%20System.html) functionality was [defeated by security researchers in 2017](https://ro.uow.edu.au/cgi/viewcontent.cgi?article=1542&context=eispapers1).
 
 This had serious implications for anyone whose use case relied on the cryptographic security of forensically hiding their operating system, including the evidence of its existence.
 
